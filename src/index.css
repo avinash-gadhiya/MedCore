@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    color: #161616;
+    background-color: #ffffff;
+  }
+}
+
+/* Carbon Design System Components & Overrides */
+.carbon-card {
+  border-radius: 0px !important;
+  transition: all 0.2s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+.carbon-card:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+.carbon-input {
+  border: 1px solid #e0e0e0;
+  border-bottom: 2px solid #8d8d8d;
+  background-color: #f4f4f4;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.carbon-input:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #0f62fe;
+  border-bottom: 2px solid #0f62fe;
+}
+
+.carbon-btn-primary {
+  background-color: #0f62fe;
+  color: #ffffff;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.carbon-btn-primary:hover {
+  background-color: #0043ce;
+}
+
+.carbon-btn-primary:active {
+  transform: scale(0.99);
+}
+
+.carbon-btn-secondary {
+  border: 1px solid #0f62fe;
+  color: #0f62fe;
+  background-color: transparent;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.carbon-btn-secondary:hover {
+  background-color: #d0e2ff;
+}
+
+/* Custom scrollbars & utilities */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f4f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c6c6c6;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8d8d8d;
+}
+
+/* Hide scrollbar for clean horizontal mobile swipe tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Mobile safe padding */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
+
